@@ -1,0 +1,7 @@
+Linux Basic Commands
+pwd - Print working directory
+ls - List files
+mkdir - Create directory
+touch - Create file
+cd - Change directory
+cat - Display file content
