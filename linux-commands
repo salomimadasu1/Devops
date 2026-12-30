@@ -5,3 +5,4 @@ mkdir - Create directory
 touch - Create file
 cd - Change directory
 cat - Display file content
+chmod - Change file permissions
